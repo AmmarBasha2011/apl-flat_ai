@@ -1,0 +1,20 @@
+{
+  "name": "flat_ai",
+  "package": "flat-ai",
+  "version": "1.0.0",
+  "title": "مكتبة flat_ai للغة APL",
+  "description": "مكتبة flat_ai للغة APL. كلمات عربية للغة APL تلف حزمة flat_ai.",
+  "entry": "flat_ai_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "flat-ai"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "flat_ai"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-flat_ai"
+}
