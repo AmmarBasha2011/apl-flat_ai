@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة flat_ai للغة APL
 
 مكتبة flat_ai للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `flat_ai`.
